@@ -1,0 +1,88 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <meta name="theme-color" content="#315b43">
+  <meta name="description" content="Bible Bloom — grow in the Word every day.">
+  <title>Bible Bloom</title>
+  <link rel="manifest" href="manifest.webmanifest">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <header class="topbar">
+    <div class="brand"><span class="brand-mark">✿</span><span>BIBLE <b>BLOOM</b></span></div>
+    <label class="language-wrap" for="language">Language
+      <select id="language" aria-label="Choose language">
+        <option value="en">English</option><option value="te">తెలుగు</option>
+        <option value="hi">हिन्दी</option><option value="ta">தமிழ்</option>
+        <option value="ml">മലയാളം</option><option value="kn">ಕನ್ನಡ</option>
+        <option value="bn">বাংলা</option><option value="mr">मराठी</option>
+        <option value="gu">ગુજરાતી</option><option value="pa">ਪੰਜਾਬੀ</option>
+        <option value="ur">اردو</option><option value="es">Español</option>
+        <option value="fr">Français</option><option value="de">Deutsch</option>
+        <option value="ar">العربية</option><option value="zh">中文</option>
+        <option value="ko">한국어</option><option value="ja">日本語</option>
+      </select>
+    </label>
+  </header>
+
+  <main>
+    <section class="hero">
+      <div class="hero-copy">
+        <p class="eyebrow">A LITTLE WORD. EVERY DAY.</p>
+        <h1>Let your faith<br><em>grow.</em></h1>
+        <p>Read, learn, and grow closer to the Bible — one day at a time.</p>
+        <a class="primary-link" href="#daily">Today's verse <span>↓</span></a>
+      </div>
+      <div class="hero-art" aria-hidden="true"><div class="sun"></div><div class="leaf leaf-one"></div><div class="leaf leaf-two"></div><div class="stem"></div><div class="book">✝</div></div>
+    </section>
+
+    <section class="section-grid" id="daily">
+      <article class="panel verse-panel">
+        <div class="section-label"><span>✦</span> DAILY VERSE</div>
+        <p class="date" id="todayDate"></p>
+        <blockquote id="verseText">“The Lord is my shepherd; I shall not want.”</blockquote>
+        <p class="reference" id="verseRef">Psalm 23:1</p>
+        <button class="quiet-button" id="newVerse">Show another verse ↗</button>
+      </article>
+      <article class="panel reminder-panel">
+        <div class="section-label"><span>◷</span> WEEKLY QUIZ</div>
+        <h2 id="countdownTitle">The next Bible Quiz</h2>
+        <div class="countdown" id="countdown">Loading…</div>
+        <p class="muted">Quiz day: Sunday · Take it anytime that day.</p>
+        <button class="primary-button" id="quizButton">Open weekly quiz</button>
+      </article>
+    </section>
+
+    <section class="features">
+      <div><span class="feature-icon">⌖</span><h3>Read the Bible</h3><p>Spend time with Scripture, chapter by chapter.</p></div>
+      <div><span class="feature-icon">✎</span><h3>Learn and understand</h3><p>Explore clear explanations and Bible stories.</p></div>
+      <div><span class="feature-icon">🏆</span><h3>Weekly challenge</h3><p>Test what you know and celebrate learning.</p></div>
+    </section>
+
+    <section class="panel quiz-panel hidden" id="quizPanel">
+      <div class="section-label">SUNDAY BIBLE QUIZ</div>
+      <h2>Try a practice question</h2>
+      <p>Who built the ark?</p>
+      <div class="answers">
+        <button data-answer="Moses">Moses</button>
+        <button data-answer="Noah">Noah</button>
+        <button data-answer="Abraham">Abraham</button>
+        <button data-answer="David">David</button>
+      </div>
+      <p id="quizFeedback" class="feedback" aria-live="polite"></p>
+    </section>
+
+    <section class="settings panel" id="settings">
+      <div><div class="section-label">REMINDERS</div><h2>Make time for the Word</h2>
+      <p class="muted">Choose to allow reminders on this device. This starter version demonstrates permission only; reliable scheduled notifications need a push-notification server.</p></div>
+      <button class="outline-button" id="enableNotifications">Enable notifications</button>
+      <p class="status" id="notificationStatus" aria-live="polite">Notifications are not enabled.</p>
+    </section>
+  </main>
+
+  <footer><span>✿ BIBLE BLOOM</span><span>Grow in the Word, every day.</span></footer>
+  <script src="app.js"></script>
+</body>
+</html>

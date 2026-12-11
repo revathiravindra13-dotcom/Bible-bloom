@@ -1,0 +1,10 @@
+{
+  "name": "Bible Bloom",
+  "short_name": "Bible Bloom",
+  "start_url": "./",
+  "display": "standalone",
+  "background_color": "#faf8f1",
+  "theme_color": "#315b43",
+  "description": "Grow in the Word every day.",
+  "icons": []
+}
